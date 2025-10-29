@@ -1,0 +1,5 @@
+2025-10-28 22:23:37 | INFO | genai | Starting vector DB test...
+2025-10-28 22:23:45 | INFO | genai | collections=[CollectionDescription(name='genai_docs')]
+2025-10-28 22:23:46 | INFO | genai | Vector DB connected successfully.
+2025-10-28 22:23:47 | INFO | genai | Added 4 documents to collection 'genai_docs'.
+2025-10-28 22:23:47 | INFO | genai | Vector DB test completed successfully.

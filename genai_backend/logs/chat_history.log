@@ -1,0 +1,19 @@
+[2025-10-29 14:52:14,619] DEBUG [chat] API POST received | session=test123 | message='Hi, who are you?'
+[2025-10-29 14:52:14,637] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,642] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,646] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,656] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,662] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,666] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,673] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,677] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,681] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,689] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,694] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,697] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,701] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:14,706] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:14,707] INFO [chat] Loaded 14 messages for session: test123
+[2025-10-29 14:52:16,271] DEBUG [chat] Added message: role=user, session=test123
+[2025-10-29 14:52:16,916] DEBUG [chat] Added message: role=assistant, session=test123
+[2025-10-29 14:52:16,918] DEBUG [chat] Reply generated | session=test123
