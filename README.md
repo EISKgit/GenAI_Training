@@ -1,153 +1,130 @@
 
 ---
 
-## PREREQUISITES CHECKLIST
+#  Generative AI 
 
-Before testing:
-You should already have:
+## Basic: Python + Django
 
-* `genai_backend` Django project
-* `chat` app
-* All code from **Subtasks 3.1–3.5** in place
-* Installed packages:
+### Overview
 
-  ```bash
-  pip install django djangorestframework langchain langchain-groq
-  ```
+This guide outlines the essential components for training **Generative AI (Gen AI) developers**.
+The focus areas include:
 
-You have your **GROQ API key** set in environment variables:
-
-```bash
-setx GROQ_API_KEY "your_actual_groq_api_key"
-```
-
-(Or export in Linux/macOS: `export GROQ_API_KEY="..."`)
+* Data extraction
+* Vector databases
+* Chat history management
+* Interaction with Large Language Models (LLMs)
+* Token tracking
+* Agent creation
+* Custom tool and workflow development
 
 ---
 
-## STEP 1: Run the Django server
+## 1. Data Extraction from Source/File
 
-From the project root:
+**Objective:**
+Efficiently load data from various sources for processing by Gen AI models.
 
-```bash
-python manage.py runserver
-```
+**Implementation:**
 
-If successful, you’ll see something like:
+* Create a class `FileHandling` or `SourceHandling` to manage data loading (data loaders) from different sources such as:
 
-```
-Starting development server at http://127.0.0.1:8000/
-```
-
----
-
-## STEP 2: Open Postman or cURL
-
-Send a POST request to the DRF endpoint:
-
-```
-POST http://127.0.0.1:8000/api/chat/
-```
-
-With the following JSON body:
-
-```json
-{
-  "session_id": "test123",
-  "message": "Hi, who are you?"
-}
-```
-
-Expected response (from ChatGroq):
-
-```json
-{
-  "reply": "Hello! I'm an AI model built by Groq, here to assist you."
-}
-```
+  * Text files
+  * PDFs
+  * DOCX
+* Ensure robust error handling and logging.
 
 ---
 
-## STEP 3: Test Context Retention
+## 2. Vector Database (Vector DB)
 
-Now send a second message with the same session ID:
+**Objective:**
+Enable efficient storage and retrieval of embeddings for similarity search.
 
-```json
-{
-  "session_id": "test123",
-  "message": "Can you remember what I said earlier?"
-}
-```
+**Implementation:**
 
-The response should reflect context awareness, for example:
+* Create separate classes for different Vector DBs, e.g., **Qdrant**, **Pinecone**.
+* Implement functionalities:
 
-```json
-{
-  "reply": "Yes, you greeted me earlier and asked who I am!"
-}
-```
+  * **Storage:** includes text splitting and embedding generation using models like OpenAI, Hugging Face, Cohere, etc.
+  * **Retrieval:** efficient similarity search and ranking of documents.
 
-This confirms your chat history from SQLite was reloaded correctly for this session.
+**Considerations:**
+
+* Dynamize options in text splitters.
+* Dynamize embedding models based on use cases.
 
 ---
 
-## STEP 4: Verify in SQLite
+## 3. Chat History Management
 
-To confirm persistence:
-
-```bash
-python manage.py dbshell
-```
-
-Then run:
-
-```sql
-SELECT * FROM chat_chathistory ORDER BY timestamp;
-```
-
-You should see something like:
-
-| id | session_id | role      | message                         | timestamp           |
-| -- | ---------- | --------- | ------------------------------- | ------------------- |
-| 1  | test123    | user      | Hi, who are you?                | 2025-10-28 11:40:00 |
-| 2  | test123    | assistant | Hello! I'm an AI model...       | 2025-10-28 11:40:02 |
-| 3  | test123    | user      | Can you remember what I said... | 2025-10-28 11:41:00 |
-| 4  | test123    | assistant | Yes, you greeted me earlier...  | 2025-10-28 11:41:02 |
+**Objective:**
+Store and retrieve previous chat interactions in a database to enhance user experience and improve LLM responses.
 
 ---
 
-## STEP 5: Optional – Django Admin Interface
+## 4. Data Flow to LLM for Response Generation
 
-To view chat history in a friendly UI:
+**Objective:**
+Effectively utilize chat history and retrieved context for generating accurate responses.
 
-1. In `chat/admin.py`:
+**Implementation:**
 
-   ```python
-   from django.contrib import admin
-   from .models import ChatHistory
-
-   admin.site.register(ChatHistory)
-   ```
-
-2. Create a superuser:
-
-   ```bash
-   python manage.py createsuperuser
-   ```
-
-3. Visit:
-   [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
-   Log in and open **ChatHistories** to view saved conversations.
+* Pass the retrieved context and chat history to the LLM.
+* Implement **prompt engineering techniques** to improve response quality.
 
 ---
 
-## Quick Debug Tips
+## 5. Token Usage Tracking
 
-| Problem                                   | Fix                                                                          |
-| ----------------------------------------- | ---------------------------------------------------------------------------- |
-| `No module named 'langchain_groq'`        | Run `pip install langchain-groq`                                             |
-| `GROQ_API_KEY not found`                  | Ensure you set the environment variable                                      |
-| `sqlite3.OperationalError: no such table` | Run `python manage.py makemigrations && python manage.py migrate`            |
-| Empty response                            | Check if the `ChatGroq` model name (`llama-3.1-70b`) is correct or available |
+**Objective:**
+Monitor and optimize token consumption to manage costs and performance.
+
+**Implementation:**
+
+* Implement **logging handlers** or **callbacks** to track token usage per request.
 
 ---
+
+## 6. Creating Agents with Tool Integration
+
+**Objective:**
+Enhance LLM capabilities by integrating tools and APIs.
+
+**Implementation:**
+
+* Attach available tools to agents, such as:
+
+  * Search engines
+  * Database queries
+  * APIs (third-party services)
+
+---
+
+## 7. Custom Tool Development
+
+**Objective:**
+Build specialized tools that can be bound to an LLM for specific tasks.
+
+**Implementation:**
+
+* Define tool functionality (e.g., financial data retrieval, automated coding assistants, etc.).
+* Integrate with the LLM using **direct function calls (binding)**.
+
+---
+
+## 8. Workflow Exploration and Use Case Development
+
+**Objective:**
+Develop workflows for various Generative AI use cases.
+
+**Implementation:**
+
+* Explore different **workflows**.
+* For each workflow, create corresponding **use cases** with:
+
+  * Proper code implementation
+  * Visual **workflow graph**
+
+---
+
