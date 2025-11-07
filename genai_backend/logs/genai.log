@@ -33,3 +33,19 @@
 [2025-10-29 14:52:16,266] INFO [llm_service] User input received | session=test123 | text='Hi, who are you?'
 [2025-10-29 14:52:16,917] INFO [llm_service] LLM response generated | session=test123 | latency=0.63s
 [2025-10-29 14:52:16,996] INFO [basehttp] "POST /api/chat/ HTTP/1.1" 200 5919
+[2025-10-30 17:02:37,280] INFO [autoreload] Watching for file changes with StatReloader
+[2025-10-30 17:02:43,856] WARNING [log] Not Found: /
+[2025-10-30 17:02:43,858] WARNING [basehttp] "GET / HTTP/1.1" 404 2333
+[2025-10-30 17:02:49,825] INFO [basehttp] "GET /admin/ HTTP/1.1" 200 10503
+[2025-10-30 17:02:49,860] INFO [basehttp] "GET /static/admin/css/base.css HTTP/1.1" 304 0
+[2025-10-30 17:02:49,860] INFO [basehttp] "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+[2025-10-30 17:02:49,861] INFO [basehttp] "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+[2025-10-30 17:02:49,890] INFO [basehttp] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+[2025-10-30 17:02:49,890] INFO [basehttp] "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+[2025-10-30 17:02:49,894] INFO [basehttp] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+[2025-10-30 17:02:49,953] INFO [basehttp] "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+[2025-10-30 17:02:49,964] INFO [basehttp] "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+[2025-10-30 17:02:49,976] INFO [basehttp] "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+[2025-10-30 17:02:49,976] INFO [basehttp] "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+[2025-10-30 17:02:50,920] WARNING [log] Not Found: /chat
+[2025-10-30 17:02:50,920] WARNING [basehttp] "GET /chat HTTP/1.1" 404 2363

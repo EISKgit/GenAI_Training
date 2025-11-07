@@ -1,0 +1,2 @@
+[2025-10-31 09:02:46,140] WARNING in callbacks: No token usage metadata available; estimating manually.
+[2025-10-31 09:02:52,768] INFO in callbacks: Token usage stored for Groq (llama-3.3-70b-versatile): 356 tokens, $0.0004

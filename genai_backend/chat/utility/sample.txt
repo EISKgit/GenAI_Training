@@ -1,0 +1,48 @@
+sections = [
+    ("1. Introduction to MBBS",
+     "MBBS stands for Bachelor of Medicine, Bachelor of Surgery. It is a 5.5-year undergraduate medical degree "
+     "designed to train students in anatomy, physiology, pathology, pharmacology, clinical medicine, and surgery. "
+     "The goal is to develop the ability to diagnose, treat, and care for patients holistically."),
+
+    ("2. MBBS Curriculum Overview",
+     "The curriculum is divided into pre-clinical, para-clinical, and clinical phases across 4.5 years, followed by "
+     "a one-year internship. Each phase focuses on a different aspect of medicine."),
+
+    ("3. Pre-Clinical Phase (1st Year)",
+     "Subjects: Anatomy, Physiology, Biochemistry.\n"
+     "Focus: Understanding the structure and function of the human body at macroscopic and microscopic levels."),
+
+    ("4. Para-Clinical Phase (2nd Year)",
+     "Subjects: Pathology, Microbiology, Pharmacology, Forensic Medicine.\n"
+     "Focus: Mechanisms of disease, action of drugs, and medico-legal responsibilities."),
+
+    ("5. Clinical Phase (3rd & Final Year)",
+     "Subjects: Medicine, Surgery, Pediatrics, Obstetrics & Gynecology, Psychiatry, Dermatology, Community Medicine.\n"
+     "Focus: Clinical diagnosis, patient management, and treatment protocols."),
+
+    ("6. Internship (House Surgeon Phase)",
+     "A one-year rotating internship across major departments like Medicine, Surgery, Pediatrics, and OBG "
+     "to gain practical hands-on experience."),
+
+    ("7. Core Clinical Skills",
+     "- Taking patient history and performing physical examinations\n"
+     "- Writing safe prescriptions\n"
+     "- Interpreting diagnostic tests\n"
+     "- Performing emergency procedures like CPR\n"
+     "- Communicating empathetically with patients"),
+
+    ("8. Prescription Writing",
+     "A complete prescription includes patient details, diagnosis, drug name, dosage, route, frequency, and "
+     "duration, followed by the doctor’s name and registration number.\n\nExample:\n"
+     "Tab. Amoxicillin 500 mg – 1 tab every 8 hrs for 7 days after meals\n"
+     "Tab. Paracetamol 500 mg – 1 tab every 6 hrs if fever >100°F\n"
+     "Drink plenty of fluids and follow up in 5 days."),
+
+    ("9. Preventive and Ethical Medicine",
+     "Focus on disease prevention, informed consent, patient confidentiality, and ethical practice. "
+     "Prevention is always better than cure."),
+
+    ("10. Continuous Learning",
+     "After MBBS, doctors pursue specialization through MD/MS or fellowships. Continuing Medical Education (CME) "
+     "ensures doctors stay updated with the latest medical advances.")
+]
